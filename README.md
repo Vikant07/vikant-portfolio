@@ -2,7 +2,7 @@
 
 A personal portfolio website highlighting analytics projects, technical skills, professional experience, and contact details.
 
-## Live portfolio
+## Profiles and contact
 - GitHub profile: https://github.com/Vikant07
 - LinkedIn: https://www.linkedin.com/in/vikantkumar/
 - Email: vikant019191@gmail.com
